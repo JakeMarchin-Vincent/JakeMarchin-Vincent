@@ -2,7 +2,7 @@
 
 A customer asks for a Friday visit. The calendar says “requested”. Your assistant promises Friday. Use this exercise to decide where the mistake happened and fix it without rewriting every assistant.
 
-[Department brief](departments.md) · [Field note](field-note.md) · [Public skills](https://github.com/JakeMarchin-Vincent/skills)
+[Full responsibility map](responsibilities.md) · [Department brief](departments.md) · [Field note](field-note.md) · [Public skills](https://github.com/JakeMarchin-Vincent/skills)
 
 ## Run the exercise
 
