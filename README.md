@@ -2,14 +2,14 @@
 
 Perth, Australia · **EMVY**
 
-I build AI tools for teams in Perth. Start with [the chat code and its tests](chat.md), [install a skill](https://github.com/JakeMarchin-Vincent/skills) or try the booking review below without installing anything.
+I build AI tools for teams in Perth. Start with [the offline chat and editable draft](chat/), [install a skill](https://github.com/JakeMarchin-Vincent/skills) or try the booking review below without installing anything.
 
 ## Explore EMVY
 
 | Area | Start with real work |
 |:--|:--|
 | Platform | [Follow a chat message](chat.md) from the screen to the server and back. The full operations workspace isn’t available here yet. |
-| Workforce | [Seven roles](workforce.md) and [the A–O department brief](departments.md). Try giving two departments the same booking record. |
+| Workforce | [201 responsibilities and 18 shared abilities](responsibilities.md) · [Seven roles](workforce.md) · [the A–O department brief](departments.md). Try giving two departments the same booking record. |
 | Skills | [Browse by job](https://github.com/JakeMarchin-Vincent/skills#browse-by-job) or [run a decision session](https://github.com/JakeMarchin-Vincent/skills/tree/master/jakemvy-agents/skills/boltz-sesh). |
 | Workflows | [Map a process](https://github.com/JakeMarchin-Vincent/skills/blob/master/jakemvy-automation/skills/workflow-mapping/SKILL.md), then [decide where a fix belongs](https://github.com/JakeMarchin-Vincent/skills/blob/master/docs/workflows/maintain-reusable-work.md). |
 | Plugins and MCP | [Claude Code installation](https://github.com/JakeMarchin-Vincent/skills#install-in-claude-code) · [plugin catalogue](https://github.com/JakeMarchin-Vincent/skills/blob/master/.claude-plugin/marketplace.json). These are plugins, not an MCP server. |

@@ -2,6 +2,8 @@
 
 [Directory](README.md) / Platform / Chat
 
+**Want the reusable component instead?** [Open the offline chat and editable draft](chat/). The audit application below uses its own implementation.
+
 A visitor answers a question. The screen needs a reply to show them, and the next step needs a structured assessment. Those are two different outputs. Here’s where to look when one is wrong.
 
 1. **Two bubbles or a missing message?** Start in [the screen](https://github.com/JakeMarchin-Vincent/emvy-audit-chatbot/blob/main/src/app/page.tsx). Search for `sendMessage`. Look at how the user message and the empty reply enter the conversation together.
