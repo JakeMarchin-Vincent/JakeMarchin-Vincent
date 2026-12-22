@@ -2,7 +2,22 @@
 
 Perth, Australia · **EMVY**
 
-I build tools for the work between a customer’s first request and the moment someone can say “it’s done”. Here’s a small one you can try without installing anything.
+I build AI tools for teams in Perth. Start with [the chat code and its tests](chat.md), [install a skill](https://github.com/JakeMarchin-Vincent/skills) or try the booking review below without installing anything.
+
+## Explore EMVY
+
+| Area | Start with real work |
+|:--|:--|
+| Platform | [Follow a chat message](chat.md) from the screen to the server and back. The full operations workspace isn’t available here yet. |
+| Workforce | [Seven roles](workforce.md) and [the A–O department brief](departments.md). Try giving two departments the same booking record. |
+| Skills | [Browse by job](https://github.com/JakeMarchin-Vincent/skills#browse-by-job) or [run a decision session](https://github.com/JakeMarchin-Vincent/skills/tree/master/jakemvy-agents/skills/boltz-sesh). |
+| Workflows | [Map a process](https://github.com/JakeMarchin-Vincent/skills/blob/master/jakemvy-automation/skills/workflow-mapping/SKILL.md), then [decide where a fix belongs](https://github.com/JakeMarchin-Vincent/skills/blob/master/docs/workflows/maintain-reusable-work.md). |
+| Plugins and MCP | [Claude Code installation](https://github.com/JakeMarchin-Vincent/skills#install-in-claude-code) · [plugin catalogue](https://github.com/JakeMarchin-Vincent/skills/blob/master/.claude-plugin/marketplace.json). These are plugins, not an MCP server. |
+| Engineering | [Look for existing work before building](reuse.md) · [run the chat tests](chat.md) · [check documentation](https://github.com/JakeMarchin-Vincent/skills/blob/master/tools/check_docs.py). |
+| Products | [Audit chatbot](https://github.com/JakeMarchin-Vincent/emvy-audit-chatbot) · [design library](https://github.com/JakeMarchin-Vincent/emvy-design-library) · [prompt playbook](https://github.com/JakeMarchin-Vincent/dawn-ai-agent-playbook/blob/main/app/playbook.md). These links open source files, not hosted demos. |
+| Open source | [Try the skill template](https://github.com/JakeMarchin-Vincent/skills/tree/master/_template) or [report a failing example](https://github.com/JakeMarchin-Vincent/skills/issues/new). |
+
+**Knowledge and creative work:** [record a lesson](field-note.md), [compare design references](https://github.com/JakeMarchin-Vincent/emvy-design-library/blob/main/data/sites.ts) or [check the tools behind a build](https://github.com/JakeMarchin-Vincent/emvy-design-library/blob/main/data/open-source-stack.ts).
 
 ### Would you send this?
 
