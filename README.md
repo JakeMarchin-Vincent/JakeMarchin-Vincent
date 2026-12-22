@@ -14,6 +14,8 @@ Give [the review instructions](https://github.com/JakeMarchin-Vincent/skills/blo
 
 A useful reply catches **“confirmed”** and suggests “We received your request for Friday. The date still needs approval.” Change the record to *confirmed* and run it again. This time it should leave the sentence alone.
 
+[Run this example across seven departments](workforce.md) · [Read the prompt playbook](https://github.com/JakeMarchin-Vincent/dawn-ai-agent-playbook/blob/main/app/playbook.md)
+
 ### Pick a job
 
 | I want to… | Start here |
