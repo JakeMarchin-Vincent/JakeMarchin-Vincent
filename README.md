@@ -2,7 +2,7 @@
 
 Perth, Australia · EMVY
 
-I run EMVY, an AI consultancy in Perth, Australia. We build AI tools that check work before it reaches a customer.
+I build AI tools and agent systems, and put them through real use in public. I run EMVY, an AI consultancy in Perth.
 
 ## Try it without an account
 
