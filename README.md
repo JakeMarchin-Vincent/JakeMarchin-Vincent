@@ -12,12 +12,12 @@ I build AI tools for teams in Perth. Start with [the offline chat and editable d
 | Workforce | [201 responsibilities and 18 shared abilities](responsibilities.md) · [Seven roles](workforce.md) · [the A–O department brief](departments.md). Try giving two departments the same booking record. |
 | Skills | [Browse by job](https://github.com/JakeMarchin-Vincent/skills#browse-by-job) or [run a decision session](https://github.com/JakeMarchin-Vincent/skills/tree/master/jakemvy-agents/skills/boltz-sesh). |
 | Workflows | [Map a process](https://github.com/JakeMarchin-Vincent/skills/blob/master/jakemvy-automation/skills/workflow-mapping/SKILL.md), then [decide where a fix belongs](https://github.com/JakeMarchin-Vincent/skills/blob/master/docs/workflows/maintain-reusable-work.md). |
-| Plugins and MCP | [Claude Code installation](https://github.com/JakeMarchin-Vincent/skills#install-in-claude-code) · [plugin catalogue](https://github.com/JakeMarchin-Vincent/skills/blob/master/.claude-plugin/marketplace.json). These are plugins, not an MCP server. |
+| Install in your assistant | **ChatGPT/Codex:** [one-command skill install](https://github.com/JakeMarchin-Vincent/skills#try-first--review-a-customer-email) · **Claude Code:** [plugin marketplace](https://github.com/JakeMarchin-Vincent/skills#install-in-claude-code) · **Hermes:** [direct skill install](https://github.com/JakeMarchin-Vincent/skills#existing-hermes-packages). Same catalogue, three doors. |
 | Engineering | [Look for existing work before building](reuse.md) · [run the chat tests](chat.md) · [check documentation](https://github.com/JakeMarchin-Vincent/skills/blob/master/tools/check_docs.py). |
-| Products | [Audit chatbot](https://github.com/JakeMarchin-Vincent/emvy-audit-chatbot) · [design library](https://github.com/JakeMarchin-Vincent/emvy-design-library) · [prompt playbook](https://github.com/JakeMarchin-Vincent/dawn-ai-agent-playbook/blob/main/app/playbook.md). These links open source files, not hosted demos. |
+| Builds | Start with the [offline chat and editable draft](chat/). **Marrvlyn**, our reusable department model across ventures, and our products publish fictional demos here — real client code stays private. |
 | Open source | [Try the skill template](https://github.com/JakeMarchin-Vincent/skills/tree/master/_template) or [report a failing example](https://github.com/JakeMarchin-Vincent/skills/issues/new). |
 
-**Knowledge and creative work:** [record a lesson](field-note.md), [compare design references](https://github.com/JakeMarchin-Vincent/emvy-design-library/blob/main/data/sites.ts) or [check the tools behind a build](https://github.com/JakeMarchin-Vincent/emvy-design-library/blob/main/data/open-source-stack.ts).
+**The Lab:** [record a lesson](field-note.md) · [look for existing work before building](reuse.md) · [browse the experiments shelf](https://github.com/JakeMarchin-Vincent/skills/tree/master/jakemvy-lab).
 
 ### Would you send this?
 
@@ -29,7 +29,7 @@ Give [the review instructions](https://github.com/JakeMarchin-Vincent/skills/blo
 
 A useful reply catches **“confirmed”** and suggests “We received your request for Friday. The date still needs approval.” Change the record to *confirmed* and run it again. This time it should leave the sentence alone.
 
-[Run this example across seven departments](workforce.md) · [Read the prompt playbook](https://github.com/JakeMarchin-Vincent/dawn-ai-agent-playbook/blob/main/app/playbook.md)
+[Run this example across seven departments](workforce.md)
 
 ### Pick a job
 
