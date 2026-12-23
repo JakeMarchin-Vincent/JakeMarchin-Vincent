@@ -1,32 +1,31 @@
-# Follow a message through the audit chatbot
+# Follow a message through the chat component
 
 [Directory](README.md) / Platform / Chat
 
-**Want the reusable component instead?** [Open the offline chat and editable draft](chat/). The audit application below uses its own implementation.
+**Start with the demos:** [Harbour walk](chat/index.html) and the [draft room](chat/workspace.html) run offline in your browser. [Open the tests](chat/tests.html) and look for 11 passes followed by `DONE`.
 
-A visitor answers a question. The screen needs a reply to show them, and the next step needs a structured assessment. Those are two different outputs. Here’s where to look when one is wrong.
+A visitor types a message. The screen needs a reply to show them, and the next step may need a structured result. Those are two different outputs. Here's where to look in [chat.js](chat/chat.js) when one is wrong.
 
-1. **Two bubbles or a missing message?** Start in [the screen](https://github.com/JakeMarchin-Vincent/emvy-audit-chatbot/blob/main/src/app/page.tsx). Search for `sendMessage`. Look at how the user message and the empty reply enter the conversation together.
-2. **No response?** Follow `callChatApi` to [the server route](https://github.com/JakeMarchin-Vincent/emvy-audit-chatbot/blob/main/src/app/api/chat/route.ts). Keep model credentials on the server.
-3. **The reply displays formatting or loses an answer?** Compare [the parser](https://github.com/JakeMarchin-Vincent/emvy-audit-chatbot/blob/main/src/lib/chat-parse.ts) with [its test cases](https://github.com/JakeMarchin-Vincent/emvy-audit-chatbot/blob/main/src/lib/chat-parse.test.ts). It separates the text a visitor reads from the assessment the application keeps.
-4. **Wrong state after returning?** Compare [the store](https://github.com/JakeMarchin-Vincent/emvy-audit-chatbot/blob/main/src/lib/use-audit-store.ts) with [its tests](https://github.com/JakeMarchin-Vincent/emvy-audit-chatbot/blob/main/src/lib/use-audit-store.test.ts).
-
-## Run just the parser tests
-
-Use Node 22, Git, tar and a new working directory. This uses the tested revision and leaves the web build and its CSS plugins out of the test. No customer files, model key or live messages needed.
-
-```sh
-git clone https://github.com/JakeMarchin-Vincent/emvy-audit-chatbot.git
-cd emvy-audit-chatbot
-git checkout --detach 44da4293d5e3071744e777ca1edafa6ab6fc01ac
-mkdir ../chat-check
-git archive HEAD src/lib/agent.ts src/lib/chat-parse.ts src/lib/chat-parse.test.ts | tar -x -C ../chat-check
-cd ../chat-check
-npx --yes vitest@2.1.9 run src/lib/chat-parse.test.ts --maxWorkers=1 --minWorkers=1
-```
-
-Expected: **29 tests pass**. This checks how a response is read. It does not test the interface, a live model or saved sessions.
+1. **Two bubbles or a missing message?** Find where the user message and the empty reply enter the conversation together around the send path. While the reply is pending, the visitor can keep typing: the next draft is held in `chat.draft`.
+2. **No response?** The host supplies the reply: the `onSend` callback you pass to `mountChat`. It must return a non-empty string or reject. A retry reuses the same message ID so the host can treat it as a single request.
+3. **Reply shows the wrong thing?** The component renders text only. Any parsing, assessment or formatting belongs to the host's `onSend` function.
+4. **Wrong state after returning?** On a user or thread change, remove the previous element and mount a fresh one. Never move a pending request to a different account.
 
 ## What can travel to another product?
 
-The assessment fields belong to the audit. Before sharing a composer, test two independent hosts with different data and permissions. Send once, delay the reply, change threads, then switch users. Check that the reply stays with its original thread, the next user sees no draft and a retry never adds a second copy. An editable workspace also needs its own edit, save, reopen and undo checks. The audit screen alone doesn’t provide that package.
+Both examples load the same [chat.js](chat/chat.js). Mount once on a fresh element with a height:
+
+```html
+<div id="thread" style="height:420px"></div>
+<script src="chat.js"></script>
+<script>
+const chat = mountChat(document.querySelector('#thread'), {
+  peer: 'Local echo',
+  onSend: async ({id, text}) => `You wrote: ${text}`
+});
+</script>
+```
+
+Before doing real work, the server must check access, set a timeout, and handle repeated IDs for that user and conversation as a single request. Keep credentials off the page. Test two independent hosts with different data and permissions: send once, delay the reply, change threads, then switch users. The reply must stay with its original thread, the next user must see no draft, and a retry must never add a second copy. An editable workspace also needs its own edit, save, reopen and undo checks — the [draft room](chat/workspace.html) shows those working offline.
+
+These are original browser examples with scripted replies, not extracts from a production product. No login, persistent chat history, rich canvas, live model or product integration is included.
