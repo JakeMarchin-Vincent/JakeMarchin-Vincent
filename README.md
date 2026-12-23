@@ -22,9 +22,11 @@ Run this example across seven departments.
 
 ## Explore EMVY
 
-**Platform.** Follow a chat message from the screen to the server and back. The full operations workspace isn't available here yet.
+**Platform.** Follow a chat message from the screen to the server and back. The [Mission Control template is in emvy-os](https://github.com/JakeMarchin-Vincent/emvy-os); the full operations workspace isn't available here yet.
 
-**Workforce.** 201 responsibilities and 18 shared abilities, seven roles, and the A–O department brief. Try giving two departments the same booking record.
+**Builds.** Start with the [offline chat and editable draft](chat/). **Marrvlyn**, our reusable department model across ventures, and our products publish fictional demos here. The [Daluu TeachWise template is in daluu-teachwise](https://github.com/JakeMarchin-Vincent/daluu-teachwise). Real client code stays private.
+
+**Workforce.** 201 responsibilities and 18 shared abilities, seven roles, and the A–O department brief. The public edition is in [emvy-workforce](https://github.com/JakeMarchin-Vincent/emvy-workforce). Try giving two departments the same booking record.
 
 **Skills.** Browse by job, or run a decision session.
 
