@@ -1,56 +1,63 @@
 # Jake Marchin-Vincent
 
-Perth, Australia · **EMVY**
+Perth, Australia · EMVY
 
-I build AI tools for teams in Perth — tools that check work before it reaches a customer.
+I run EMVY, an AI consultancy in Perth, Australia. We build AI tools that check work before it reaches a customer.
 
-## Try it in 60 seconds — no account
+## Try it without an account
 
-Download [the offline chat and editable draft](https://github.com/JakeMarchin-Vincent/JakeMarchin-Vincent/archive/refs/heads/main.zip), unzip it, open `chat/workspace.html` in your browser and type `check`. Accept the edit, undo it, save your draft, reopen it. No signup, no install, works offline.
+Download the offline chat and editable draft, unzip it, open `chat/workspace.html` in your browser and type `check`. You can accept the edit, undo it, save your draft and reopen it. No signup, no install, and it works offline.
 
-[How it works](chat.md) · [Browse AI skills by job](https://github.com/JakeMarchin-Vincent/skills#browse-by-job) · [Talk to EMVY](https://emvyai.com/contact)
+How it works · Browse AI skills by job · Talk to EMVY
 
 ## Would you send this?
 
-> "Your Friday appointment is confirmed."
->
-> **Booking record:** Friday requested. Awaiting approval.
+A customer asks for Friday. The booking still needs approval. The draft says, "Your Friday appointment is confirmed."
 
-Give [the review instructions](https://github.com/JakeMarchin-Vincent/skills/blob/master/jakemvy-content/skills/emvy-review/SKILL.md) and those two lines to your assistant. Ask it to check the promise against the record.
+A better reply: "Thanks for requesting Friday. We still need to confirm the date."
 
-A useful reply catches **"confirmed"** and suggests "We received your request for Friday. The date still needs approval." Change the record to *confirmed* and run it again. This time it should leave the sentence alone.
+Give the review instructions and those two lines to your assistant. Ask it to check the promise against the record. A useful reply catches "confirmed" and suggests the better wording. Change the record to confirmed and run it again. This time it should leave the sentence alone.
 
-[Run this example across seven departments](workforce.md)
+Run this example across seven departments.
 
 ## Explore EMVY
 
-| Area | Start with real work |
-|:--|:--|
-| Platform | [Follow a chat message](chat.md) from the screen to the server and back. The full operations workspace isn't available here yet. |
-| Workforce | [201 responsibilities and 18 shared abilities](responsibilities.md) · [Seven roles](workforce.md) · [the A–O department brief](departments.md). Try giving two departments the same booking record. |
-| Skills | [Browse by job](https://github.com/JakeMarchin-Vincent/skills#browse-by-job) or [run a decision session](https://github.com/JakeMarchin-Vincent/skills/tree/master/jakemvy-agents/skills/boltz-sesh). |
-| Workflows | [Map a process](https://github.com/JakeMarchin-Vincent/skills/blob/master/jakemvy-automation/skills/workflow-mapping/SKILL.md), then [decide where a fix belongs](https://github.com/JakeMarchin-Vincent/skills/blob/master/docs/workflows/maintain-reusable-work.md). |
-| Install in your assistant | **ChatGPT/Codex:** [one-command skill install](https://github.com/JakeMarchin-Vincent/skills#try-first--review-a-customer-email) · **Claude Code:** [plugin marketplace](https://github.com/JakeMarchin-Vincent/skills#install-in-claude-code) · **Hermes:** [direct skill install](https://github.com/JakeMarchin-Vincent/skills#existing-hermes-packages). Same catalogue, three doors. |
-| Engineering | [Look for existing work before building](reuse.md) · [run the chat tests](chat.md) · [check documentation](https://github.com/JakeMarchin-Vincent/skills/blob/master/tools/check_docs.py). |
-| Builds | Start with the [offline chat and editable draft](chat/). **Marrvlyn**, our reusable department model across ventures, and our products publish fictional demos here — real client code stays private. |
-| Open source | [Try the skill template](https://github.com/JakeMarchin-Vincent/skills/tree/master/_template) or [report a failing example](https://github.com/JakeMarchin-Vincent/skills/issues/new). |
+**Platform.** Follow a chat message from the screen to the server and back. The full operations workspace isn't available here yet.
 
-**The Lab:** [record a lesson](field-note.md) · [look for existing work before building](reuse.md) · [browse the experiments shelf](https://github.com/JakeMarchin-Vincent/skills/tree/master/jakemvy-lab).
+**Workforce.** 201 responsibilities and 18 shared abilities, seven roles, and the A–O department brief. Try giving two departments the same booking record.
+
+**Skills.** Browse by job, or run a decision session.
+
+**Workflows.** Map a process, then decide where a fix belongs.
+
+**Install in your assistant.** ChatGPT and Codex: one-command install. Claude Code: plugin marketplace. Hermes: direct install. Same catalogue, three doors.
+
+**Engineering.** Look for existing work before building, run the chat tests, check documentation.
+
+**Builds.** Start with the offline chat. Marrvlyn, our reusable department model across ventures, and our products publish fictional demos here. Real client code stays private.
+
+**Open source.** Try the skill template or report a failing example.
+
+**The Lab.** Record a lesson, look for existing work before building, or browse the experiments shelf.
 
 ### Pick a job
 
-| I want to… | Start here |
-|:--|:--|
-| Find where a job stalls | [Map a workflow](https://github.com/JakeMarchin-Vincent/skills/blob/master/jakemvy-automation/skills/workflow-mapping/SKILL.md) with the people who do it. |
-| Hand work to a client | [Write a handover](https://github.com/JakeMarchin-Vincent/skills/blob/master/jakemvy-building/skills/delivery-handover/SKILL.md) that separates tested work from open items. |
-| Give an AI assistant a clear job | [Adapt a department brief](departments.md) and test its judgement. |
-| Save an experiment worth repeating | [Copy the field note](field-note.md) into your project. |
+**Find where a job stalls.** Map a workflow with the people who do it.
+
+**Hand work to a client.** Write a handover that separates tested work from open items.
+
+**Give an AI assistant a clear job.** Adapt a department brief and test its judgement.
+
+**Save an experiment worth repeating.** Copy the field note into your project.
 
 ### If something goes wrong
 
-- **The offline chat won't open.** It needs a browser and no account. Download the zip, open the files locally, and use `check` in the draft room.
-- **A skill won't trigger.** Start a fresh session and name it directly. Skills need Git and Node.js for the npx route; otherwise use the Claude Code or Hermes route.
-- **Something behaves oddly.** Ask your assistant: "figure out what went wrong with the profile or skills in this session." It can read the transcript and tell you what happened.
-- **Nothing is sent.** No skill in this catalogue sends outreach or changes external records on its own.
+The offline chat needs a browser and no account. If it won't open, download the zip and open the files locally, then use `check` in the draft room.
 
-[Browse the skills catalogue](https://github.com/JakeMarchin-Vincent/skills) · [Report a case a skill missed](https://github.com/JakeMarchin-Vincent/skills/issues/new) using fictional details.
+A skill that won't trigger? Start a fresh session and name it directly. Skills need Git and Node.js for the npx route; otherwise use the Claude Code or Hermes route.
+
+Something behaving oddly? Ask your assistant to figure out what went wrong with the profile or skills in this session. It can read the transcript and tell you what happened.
+
+No skill in this catalogue sends outreach or changes external records on its own.
+
+Browse the skills catalogue · Report a case a skill missed using fictional details.
