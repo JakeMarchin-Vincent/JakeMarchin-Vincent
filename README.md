@@ -31,6 +31,13 @@ A useful reply catches **“confirmed”** and suggests “We received your requ
 
 [Run this example across seven departments](workforce.md)
 
+### If something goes wrong
+
+- **The offline chat won't open.** It needs a browser and no account. Download the zip, open the files locally, and use `check` in the draft room.
+- **A skill won't trigger.** Start a fresh session and name it directly. Skills need Git and Node.js for the npx route; otherwise use the Claude Code or Hermes route.
+- **Something behaves oddly.** Ask your assistant: "figure out what went wrong with the profile or skills in this session." It can read the transcript and tell you what happened.
+- **Nothing is sent.** No skill in this catalogue sends outreach or changes external records on its own.
+
 ### Pick a job
 
 | I want to… | Start here |
